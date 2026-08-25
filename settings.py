@@ -1,0 +1,38 @@
+# WINDOW
+
+WIDTH = 1280
+HEIGHT = 720
+
+TITLE = "Space Rizz"
+
+FPS = 60
+
+# COLORS
+
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+
+RED = (255, 60, 60)
+GREEN = (60, 255, 60)
+BLUE = (80, 150, 255)
+
+BACKGROUND = (5, 8, 20)
+
+#player
+PLAYER_SPEED = 3
+PLAYER_HEALTH = 100
+
+#enemies
+ENEMY_SPEED = 3
+ENEMY_HEALTH = 10
+
+#bullets
+BULLET_SPEED = 12
+FIRE_DELAY = 250 
+
+#meteors
+METEOR_SPEED = 5
+
+#audio
+MUSIC_VOLUME = 0.5
+SFX_VOLUME = 0.8
